@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X
 
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261224-2000.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261224-2000/King6899446/makefun-boost/rank.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261224-2000/King6899446/makefun-boost/reward.svg)](https://make.fun/bounty/boost-x-daily-20261224-2000)
+
 Entry for the make.fun bounty `boost-x-daily-20261224-2000`:
 https://make.fun/bounty/boost-x-daily-20261224-2000
 
